@@ -1,5 +1,5 @@
 // uiTokens · 目标态断言（完整用例）
-// 规格来源：.claude/plans/ui-hierarchy-redesign.md → §3 视觉 token 规范 / §9「T1 · uiTokens（目标态）」12 条
+// 规格来源：git show 76508c9:.claude/plans/ui-hierarchy-redesign.md → §3 视觉 token 规范 / §9「T1 · uiTokens（目标态）」12 条
 // 形态：node:test + node:assert/strict，零依赖；读 index.html 切成 CSS / HTML / 内联 JS 三段再断言。
 // 断言只钉住 spec 点名的语义 token：比较前折叠空白，按选择器切出规则体后再在体内找目标声明，
 // 对声明顺序与无关声明保持宽容。

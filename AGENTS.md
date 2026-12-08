@@ -3,12 +3,11 @@
 ## 文档地图
 | 文档 | 内容 |
 |---|---|
-| [PROJECT.md](PROJECT.md) | 项目目的、功能清单与状态、核心 data model、模块地图 |
+| [PROJECT.md](PROJECT.md) | 项目目的、功能清单、核心 data model、模块地图 |
 | [PATTERNS.md](PATTERNS.md) | 分层与依赖方向、跨模块状态、命名、错误处理、渲染与测试范式 |
 | [TECHSTACK.md](TECHSTACK.md) | 技术栈、依赖、外部服务、目录结构、部署 |
 | [DEVFLOW.md](DEVFLOW.md) | 运行/测试/部署命令、分支工作流 |
 | `.claude/plans/` | 跨 session 权威设计文档；进 repo 先查 Status 非 Completed 的 plan |
-| `BACKLOG.md` | 当前 session 的任务板 |
 
 ## 本 repo 铁律
 
