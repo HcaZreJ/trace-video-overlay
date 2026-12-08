@@ -1,5 +1,5 @@
 // T3 · uiExport 目标态断言（完整用例，逐条对应 §9「T3 · uiExport（目标态）」10 点）
-// spec: .claude/plans/ui-hierarchy-redesign.md → §4.5 ③ 导出 + 吸底动作条
+// spec: git show 76508c9:.claude/plans/ui-hierarchy-redesign.md → §4.5 ③ 导出 + 吸底动作条
 // 形态：读 index.html 源文件，切成 <style> CSS / <body> HTML / 内联 <script> JS 三段后做结构断言。
 import test from 'node:test';
 import assert from 'node:assert/strict';
